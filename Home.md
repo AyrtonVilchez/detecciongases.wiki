@@ -1,6 +1,6 @@
 # Sistema de detección de gases con notificación en ThingSpeak usando GPRS Shield
 
-#Introducción
+# Introducción
 Los equipos de detección de gases son productos de tecnología de seguridad y son utilizados preferentemente para proteger a las personas y asegurar la seguridad de un lugar determinado. Los sistemas de detección de gases están dedicados a detectar concentraciones de gas peligrosas, para activar alarmas y contramedidas antes de que se pueda producir una situación peligrosa para las personas, instalaciones y medioambiente.
 # Resumen
 El proyecto consiste en detectar concentraciones de gases peligrosos en un lugar determinado antes que puedan tener consecuencias dramáticas en bienes y personas.
@@ -25,7 +25,7 @@ Arduino Uno R3 posee 14 entradas/salidas digitales (6 pueden usarse como PWM), 6
 * Memoria EEPROM: 1K
 * Velocidad de reloj: 16Mhz
 ![](https://firebasestorage.googleapis.com/v0/b/pagina-personal-73696.appspot.com/o/arduino.jpg?alt=media&token=c5bf1b00-eef8-45d6-b995-64791427d6f0)
-** Sensor de gas MQ-2
+## Sensor de gas MQ-2
 Este es un sensor muy sencillo de usar, ideal para medir concentraciones de gas natural en el aire. Puede detectar concentraciones desde 300 hasta 10000 ppm.
 El módulo posee una salida analógica que proviene del divisor de voltaje que forma el sensor y una resistencia de carga. También tiene una salida digital que se calibra con un potenciómetro, esta salida tiene un Led indicador. 
 La resistencia del sensor cambia de acuerdo a la concentración del gas en el aire.
